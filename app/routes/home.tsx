@@ -22,7 +22,7 @@ export default function Home() {
             Available for projects
           </div>
           <h1 className="mb-4 font-display text-[clamp(2.1rem,4.5vw,3.25rem)] font-extrabold leading-[1.08] tracking-[-0.03em]">
-            Hi, I’m <span className="text-accent">Your Name</span> — I build fast,
+            Hi, I’m <span className="text-accent">HANI</span> — I build fast,
             modern websites.
           </h1>
           <p className="mb-7 max-w-[34ch] text-[1.1rem] text-muted">

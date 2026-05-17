@@ -15,6 +15,18 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return (
     <div className="mx-auto w-[min(100%-2.5rem,1080px)]">
+      <header className="flex justify-center pt-6 pb-2 md:pt-8">
+        <div className="[perspective:1200px]">
+          <img
+            src="/eren-dev-logo.png"
+            alt="Eren DEV"
+            className="logo-spin h-auto w-[min(100%,280px)] object-contain select-none"
+            width={280}
+            height={280}
+            draggable={false}
+          />
+        </div>
+      </header>
       <div className="grid gap-8 py-10 md:grid-cols-[1.15fr_0.85fr] md:items-center md:py-16">
         <div>
           <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[rgba(255,138,31,0.14)] px-3.5 py-1.5 text-xs font-semibold tracking-[0.02em] text-accent">
